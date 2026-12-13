@@ -4,7 +4,7 @@
     "commits_last_30d": 0,
     "issues_closed_last_30d": 0,
     "last_commit_date": "2026-05-16",
-    "oldest_open_issue_age_days": 225
+    "oldest_open_issue_age_days": 226
   },
   "ci": {
     "last_run_date": "2026-12-04",
@@ -12,7 +12,7 @@
     "test_suites": 9,
     "test_suites_passing": true
   },
-  "generated_at": "2026-12-12T17:38:46Z",
+  "generated_at": "2026-12-13T16:56:37Z",
   "schema_version": "1.0",
   "source_commit": "18de765"
 }
