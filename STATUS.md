@@ -1,6 +1,6 @@
 # Project status
 
-*Last updated: 2026-12-27 09:44 UTC. Generated automatically from the
+*Last updated: 2026-12-28 10:45 UTC. Generated automatically from the
 private development repository. See [STATUS.json](./STATUS.json) for the
 machine-readable version.*
 
@@ -12,7 +12,7 @@ machine-readable version.*
 | Issues closed | 0 |
 | Active branches | 0 |
 | Last commit | 2026-05-16 |
-| Oldest open issue (age) | 239 days |
+| Oldest open issue (age) | 240 days |
 
 ## Continuous integration
 
